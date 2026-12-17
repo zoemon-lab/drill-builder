@@ -1,0 +1,27 @@
+{
+  "name": "ドリルビルダー｜反復ドリル作成",
+  "short_name": "ドリルビルダー",
+  "description": "たし算〜わり算、分数、正負の数、文字式、1次方程式などの計算と、漢字の読み・書き、英単語、自分で作った問題リストから、毎回ちがう問題のドリルを何枚でも作れます。問題数・段組・解答つき、1枚ずつ別の問題にもできるので、くり返し練習や個別の宿題",
+  "id": "/drill-builder/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#15803d",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
